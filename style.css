@@ -1,0 +1,226 @@
+ 
+
+body{
+    background:#f4f9ff;
+    color:#222;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    background:#418fde;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header img{
+    width:120px;
+    border-radius:8px;
+    margin-top:10px;
+}
+
+/* Navigation */
+
+nav{
+    background:#2b7cd3;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:12px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Hero */
+
+.hero{
+    background:#e6f2ff;
+    text-align:center;
+    padding:40px 20px;
+}
+
+
+.hero h2{
+    color:#0066cc;
+}
+
+/* Main */
+
+main,section{
+    width:90%;
+    max-width:1000px;
+    margin:20px auto;
+}
+
+h2{
+    color:#0066cc;
+    margin-bottom:10px;
+}
+
+.Box,.tip{
+    background:#d9ecff;
+    border-left:5px solid #0066cc;
+    padding:15px;
+    border-radius:6px;
+}
+
+/* Gallery */
+
+img{
+    max-width:100%;
+    border-radius:8px;
+    margin:10px;
+}
+
+/* Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table,th,td{
+    border:1px solid #0066cc;
+}
+
+th{
+    background:#418fde;
+    color:white;
+}
+
+th,td{
+    padding:10px;
+}
+
+/* Booking Form */
+
+form{
+    background:white;
+    max-width:500px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+}
+
+fieldset{
+    border:none;
+}
+
+legend{
+    color:#0066cc;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #aaa;
+    border-radius:6px;
+}
+
+textarea{
+    height:100px;
+}
+
+button{
+    background:#2b7cd3;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#005bbb;
+}
+
+/* Footer */
+
+footer{
+    background:#418fde;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+body{
+    background:#eaf4ff;
+}
+
+header{
+    background:#4aa3ff;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    background:#0077e6;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.gallery figure{
+    width:300px;
+    text-align:center;
+    background:white;
+    border-radius:10px;
+    padding:10px;
+}
+
+.gallery img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+figcaption{
+    margin-top:10px;
+    color:#0077e6;
+    font-weight:bold;
+}
+
